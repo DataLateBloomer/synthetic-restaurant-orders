@@ -1,0 +1,60 @@
+menu_item_id,item_name,category,price
+1001,Garlic Bread,Starters,5.50
+1002,Tomato Basil Soup,Starters,6.50
+1003,Crispy Calamari,Starters,10.95
+1004,Buffalo Chicken Wings,Starters,9.95
+1005,Loaded Nachos,Starters,9.50
+1006,Tomato Bruschetta,Starters,7.50
+1007,Mozzarella Sticks,Starters,7.95
+2001,Classic Beef Burger,Burgers & Sandwiches,12.50
+2002,Bacon Cheeseburger,Burgers & Sandwiches,14.50
+2003,Crispy Chicken Burger,Burgers & Sandwiches,12.95
+2004,Spicy Bean Burger,Burgers & Sandwiches,11.50
+2005,Grilled Chicken Club,Burgers and Sandwiches,11.95
+2006,Pulled Pork Sandwich,Burgers & Sandwiches,12.95
+2007,Mushroom Swiss Burger,Burgers & Sandwiches,13.95
+3001,Margherita Pizza,Pizza,12.00
+3002,Pepperoni Pizza,Pizza,14.00
+3003,BBQ Chicken Pizza,Pizza,15.50
+3004,Four Cheese Pizza,PIZZA,14.50
+3005,Garden Veggie Pizza,Pizza,13.50
+3006,Hot Honey Salami Pizza,Pizza,15.95
+4001,Spaghetti Bolognese,Pasta,13.50
+4002,Creamy Mushroom Fettuccine,Pasta,13.95
+4003,Penne Arrabbiata,Pasta,11.95
+4004,Seafood Linguine,Pasta,$17.95
+4005,Baked Lasagna,Pasta,14.50
+5001,Chicken Caesar Salad,Bowls & Salads,11.95
+5002, Greek Salad,Bowls & Salads,9.95
+5003,Chicken Burrito Bowl,Bowls & Salads,12.95
+5004,Teriyaki Salmon Bowl,Bowls & Salads,15.95
+5005,Falafel Grain Bowl,Bowls & Salads,11.95
+6001,Grilled Salmon Fillet,Mains,19.95
+6002,Ribeye Steak,Mains,$27.95
+6003,Half Roast Chicken,Mains,16.95
+6004,Beer-Battered Fish & Chips,Mains,15.50
+6005,Vegetable Stir-Fry,Mains,12.50
+6006,Slow-Cooked Lamb Shank,Mains,22.50
+7001,Seasoned Fries,Sides,4.50
+7002,Sweet Potato Fries,Sides,5.25
+7003,Onion Rings,Sides,4.95
+7004,Side Salad,Sides,4.25
+7005,Coleslaw,Sides,3.25
+7006,Steamed Vegetables,Sides,4.50
+8001,Chocolate Fudge Brownie,Desserts,6.50
+8002,New York Cheesecake,Desserts,6.95
+8003,Tiramisu ,Desserts,7.25
+8004,Ice Cream Sundae,Desserts,5.50
+8005,Apple Crumble,Desserts ,6.25
+9001,Fountain Soda,Beverages,2.95
+9002,Fresh Lemonade,Beverages,3.75
+9003,Iced Tea,Beverages,3.25
+9004,Sparkling Water,Beverages,2.75
+9005,Orange Juice,beverages,3.95
+9006,Espresso,Beverages,2.75
+9007,Cappuccino,Beverages,3.95
+9008,Vanilla Milkshake,Beverages,5.95
+9009,Draft Beer,Beverages,6.50
+9010,House Wine (Glass),Beverages,8.50
+9011,Hot Chocolate,Beverages,3.95
+7001,Seasoned fries,Sides,4.50

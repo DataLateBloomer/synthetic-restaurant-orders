@@ -1,0 +1,10 @@
+table,column,type,description
+menu_items,menu_item_id,integer,Identifier of a menu item. Primary key.
+menu_items,item_name,text,Name of the dish or drink as printed on the menu.
+menu_items,category,text,Menu section the item is listed under.
+menu_items,price,decimal,"List price of one unit, in US dollars, before tax and tip."
+order_details,order_details_id,integer,Identifier of one line: a single unit of a single item. Primary key.
+order_details,order_id,integer,Identifier of the order (one table's ticket). Lines sharing an order_id were ordered together; an item ordered twice appears as two lines.
+order_details,order_date,date,Calendar date the order was placed (YYYY-MM-DD).
+order_details,order_time,time,"Local time the order was placed (HH:MM:SS, 24-hour). The same for every line of an order."
+order_details,item_id,integer,The item sold. Foreign key to menu_items.menu_item_id.
